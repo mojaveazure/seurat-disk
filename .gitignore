@@ -22,3 +22,6 @@ Meta
 /*.R
 /*.rds
 /*.Rds
+
+# Ignore claude and such
+.claude/
